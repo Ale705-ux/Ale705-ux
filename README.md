@@ -4,8 +4,6 @@ Estudiante de **2º ASIR** (Administración de Sistemas Informáticos en Red) en
 
 Todos mis servicios están publicados bajo **[Erebor Systems](https://ereborsystems.com)**, el nombre de mi empresa ficticia.
 
-<p align="center"><img src="erebor_logo.png" alt="Erebor Systems" width="420"></p>
-
 Aquí publico los despliegues de mis prácticas, cada uno con todos sus ficheros y un **manual paso a paso** que explica cómo se ha montado.
 
 ## Proyectos
